@@ -1,12 +1,14 @@
 ### Robert Bruhn
 
-PHP developer for over 20 years, lead developer of a Laravel platform since 2014.
-I run [Kept Current](https://keptcurrent.dev): maintenance for Laravel apps and the Linux servers they run on.
+Senior PHP and Laravel developer in Tallahassee, Florida. I've been at Florida State University since 2009, building web applications and running the AWS servers behind them.
 
-- Monthly package and framework updates
-- PHP and OS patching, with queue workers restarted properly
-- Critical security fixes within 24 hours
+**What I work on**
 
-Guides: [Queue workers on old PHP](https://keptcurrent.dev/guides/queue-workers-old-php) ·
-[queue:restart not working](https://keptcurrent.dev/guides/queue-restart-not-working) ·
-[Shared Redis for production and development](https://keptcurrent.dev/guides/shared-redis-production-development)
+- [BIOSPEX](https://github.com/AustinMastLab/Biospex): a Laravel platform where volunteers turn photos of museum specimens into research data. I've been its sole developer since 2014. It supports 72 research groups, 2 million specimen records and nearly 2 million volunteer transcriptions.
+- [WeDigBio Reports](https://github.com/AustinMastLab/wedigbio-reports): public statistics for the WeDigBio transcription events.
+- [Digitization Academy](https://github.com/AustinMastLab/DigitizationAcademy): the course and event site for FSU's Digitization Academy.
+- [NPI Registry Search](https://github.com/rbruhn/npi-registry-search): a Laravel and Livewire search app for the federal registry of healthcare providers.
+
+**Tools I use most:** PHP, Laravel, Livewire, Filament, MySQL, MongoDB, Redis, AWS, GitHub Actions, Pest
+
+I also write about keeping Laravel apps and servers up to date at [Kept Current](https://keptcurrent.dev).
